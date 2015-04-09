@@ -7,3 +7,4 @@
 7. [ ] Tiles Editor
 8. [ ] Sprites Editor
 9. [ ] Console
+10. [ ] Make documentation
